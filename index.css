@@ -1,0 +1,72 @@
+ .principal {
+    margin: 0;
+    padding: 0;
+    background-image: url(imagens/receita.jpg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    min-height: 100vh;
+ }
+
+ .cabecalho {
+    display: flex;
+    justify-content: center;
+    font-size: 25px;
+
+ }
+
+ .rc {
+    height: 200px;
+    width: 200px;
+    border-radius: 8px;
+    box-shadow: 1px 1px 3px black;
+ }
+
+ .rc:hover {
+    transform: scale(1.3);
+ }
+
+ .receitas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    gap: 30px;
+ }
+
+ .ft {
+    border-radius: 8px;
+ }
+
+ .receita {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+ }
+
+ .font {
+    font-size: 17px;
+    font-weight: 900;
+ }
+
+ .font0 {
+    font-size: 20px;
+    font-weight: 900;
+ }
+
+ .font01 {
+    font-size: 25px;
+ }
+
+ footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+ }
+
+ .link {
+    text-decoration: none;
+    font-weight: 900;
+ }
